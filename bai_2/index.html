@@ -8,7 +8,6 @@
   <body>
     <h1>Đăng ký vé gửi xe tháng</h1>
     <p>Bãi xe sinh viên in vé theo phiếu này; phiếu sai thông tin thì không in được vé.</p>
-    <!-- Bài N2: dựng biểu mẫu ở đây theo bảng quy tắc trong đề. -->
     <form action="/ve-thang" method="post">
 
       <label for="ma-sinh-vien">Mã sinh viên:</label>
@@ -19,7 +18,7 @@
       <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" required>
       <br/>
 
-      <p>Loại xe:</p>
+      <span>Loại xe:</span>
       <input type="radio" id="xe-may" name="loai_xe" value="xe_may" required>
       <label for="xe-may">Xe máy</label>
 
