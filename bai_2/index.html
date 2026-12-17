@@ -19,19 +19,20 @@
       <br/>
 
       <span>Loại xe:</span>
-      <input type="radio" id="xe-may" name="loai_xe" value="xe_may" required>
-      <label for="xe-may">Xe máy</label>
 
       <input type="radio" id="xe-dap" name="loai_xe" value="xe_dap" required>
       <label for="xe-dap">Xe đạp</label>
+      
+      <input type="radio" id="xe-may" name="loai_xe" value="xe_may" required>
+      <label for="xe-may">Xe máy</label>
       <br/>
 
       <label for="bien-so">Biển số (xe máy)</label>
-      <input type="text" id="bien-so" name="bien_so" pattern="[0-9]{6}" maxlength="12">
+      <input type="text" id="bien-so" name="bien_so" max="12" maxlength="12">
       <br/>
 
       <label for="so-thang">Số tháng</label>
-      <input type="number" id="so-thang" name="so_thang" min="1" max="6" value="1" maxlength="6" required>
+      <input type="number" id="so-thang" name="so_thang" min="1" max="6" value="1" required>
       <br/>
 
       <label for="ngay-bat-dau">Ngày bắt đầu</label>
